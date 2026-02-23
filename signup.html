@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<style>
+    body {
+    background-color: #7f9c97;
+    font-family: Arial, sans-serif;
+    }
+
+    label {
+        display: inline-block;
+        width: 120px;
+        margin-bottom: 10px;
+    }
+
+    button {
+        padding: 5px 10px;
+        margin-right: 5px;
+        cursor: pointer;
+    }
+</style>
+<body>
+    <div class="container">
+    <form action="" method="get" style="display: flex; justify-content: center; margin: 200px auto;" >
+        <fieldset>
+            <legend style="text-align: center;">REGISTRATION</legend>
+            <label for="">username<sup style="color: red;">*</sup>  </label><input type="text" placeholder=" Enter your name: " id="username" name="username" required minlength="8" maxlength="10">
+            <br> <br>
+            <label for="password">password<sup style="color: red;">*</sup></label>
+            <input type="password" placeholder=" Enter your password" id="password" name="password" required pattern="[A-Z, a-z]{5,10}">
+            <br><br>
+
+            <label for="code">Mobile Number<sup style="color: red;">*</sup>  </label><select name="c_code" id="code" required>
+                <option value="+91">+91</option>
+                <option value="+92">+92</option>
+                <option value="+80">+80</option>
+                <option value="+02">+02</option>
+                <option value="+68">+68</option>
+            </select>
+            <input type="tel" placeholder="Enter your Number" name="mob" required minlength="10" maxlength="10">
+
+            <br><br>
+
+            <label for="">Gender</label>
+            <input type="radio" name="Gender" id="male" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" name="Gender" id="female" value="female">
+            <label for="female">Female</label>
+
+            <br><br>
+
+            <label for="address">Address</label>
+            <textarea name="address" id="address"></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Cancel</button>
+        </fieldset>
+    </form>
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #7f9c97;
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            text-align: center;
+            padding: 20px;
+        }
+
+
+        .date-filter {
+            float: left;
+        }
+
+        .search-bar {
+            float: right;
+        }
+
+
+        table {
+            width: 100%;
+            background-color: white;
+        }
+
+        th {
+            background-color: #e0e0e0;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+        }
+
+        tr:hover {
+            background-color: #f2f2f2;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<h2>Transaction History</h2>
+
+<div>
+
+    <div class="date-filter">
+        <select>
+            <option>All Dates</option>
+            <option>Last 7 Days</option>
+            <option>This Month</option>
+            <option>Last Month</option>
+        </select>
+    </div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search transaction..." >
+    </div>
+</div>
+
+<br>
+<br>
+
+<table>
+    <tr>
+        <th>Date</th>
+        <th>Recipient</th>
+        <th>Type</th>
+        <th>Amount</th>
+    </tr>
+
+    <tr>
+        <td>01-02-2026</td>
+        <td>Spotify</td>
+        <td>Debit</td>
+        <td>₹199</td>
+    </tr>
+
+    <tr>
+        <td>03-02-2026</td>
+        <td>Netflix</td>
+        <td>Debit</td>
+        <td>₹299</td>
+    </tr>
+
+    <tr>
+        <td>05-02-2026</td>
+        <td>Salary</td>
+        <td>Credit</td>
+        <td>₹25,000</td>
+    </tr>
+
+    <tr>
+        <td>08-02-2026</td>
+        <td>Amazon</td>
+        <td>Debit</td>
+        <td>₹1,299</td>
+    </tr>
+    <tr>
+        <td>20-02-2025</td>
+        <td>Carlos Saniz</td>
+        <td>Credit</td>
+        <td>₹56978</td>
+    </tr>
+    <tr>
+        <td>30-05-2014</td>
+        <td>Mike Tyson</td>
+        <td>Credit</td>
+        <td>1999</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
